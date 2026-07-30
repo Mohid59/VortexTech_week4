@@ -75,7 +75,7 @@ vortextech-aiml-week4/
 ```
 
 ## Author
-**AI Assistant** — VortexTech AI/ML Internship, Week 4 (Capstone)
+**Mohid Saleem** — VortexTech AI/ML Internship, Week 4 (Capstone)
 
 ## Internship Track Summary
 - Week 1 — Data Cleaning & EDA (Titanic): github.com/...
